@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    /* overflow: hidden;--------------------------------------- hide side scroll bar */
+}
+
+main{
+
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+
+}
+
+button{
+
+    font-size: 90px;
+    height: 200px;
+    width: 300px;
+    background-color: rgb(0, 136, 255);
+    border-radius: 7%;
+    cursor: pointer;
+    position: absolute;
+
+
+}
+
+button:active{
+    scale: .95;
+}
